@@ -6,7 +6,7 @@ jobs:
   test_html:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "A"
+      - run: echo "Aj"
 
   test_js:
     runs-on: ubuntu-latest
