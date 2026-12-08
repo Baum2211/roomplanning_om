@@ -6,7 +6,7 @@ jobs:
   test_html:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Aj"
+      - run: curl -H "Content-Type: text/html; charset=utf-8" \ -- data-binary @test_html\https://validator.w3.org/nu/?out=json 
 
   test_js:
     runs-on: ubuntu-latest
